@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galley | Handcraft & Arts</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fef9f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Navigation */
+    header {
+      background-color: #4d2c19;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+
+    .logo {
+      font-size: 1.8em;
+      font-weight: bold;
+      color: #c47f4e;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+
+    /* Cards Section */
+    .cards-section {
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .cards-section h2 {
+      font-size: 2.2em;
+      margin-bottom: 40px;
+      color: #c47f4e;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin-bottom: 10px;
+      color: #c47f4e;
+    }
+
+    .card-content p {
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #4d2c19;
+      color: #fff;
+      padding: 30px 40px;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    footer p {
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      color: #c47f4e;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="logo">HandCraft & Arts</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="galley.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="shop.html">shop</a></li>
+        <li><a href="contacts.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Cards Section -->
+  <section class="cards-section">
+    <h2>Our Collections</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="B8.jpg" alt="Pottery">
+        <div class="card-content">
+          <h3>Pottery</h3>
+          <p>Unique handcrafted ceramics made with love and tradition.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="S7.jpg" alt="Textiles">
+        <div class="card-content">
+          <h3>rustic Wooden Bowl</h3>
+          <p>Colorful woven pieces reflecting cultural richness and artistry.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="A6.php.jpg" alt="Jewelry">
+        <div class="card-content">
+          <h3>Jewelry</h3>
+          <p>Artisan jewelry blending metal, beads, and imagination.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="B2.jpg" alt="woven baskets">
+        <div class="card-content">
+          <h3>woven baskets</h3>
+          <p>Beautful Handmade baskets for keeping same products.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="E2.php.jpg" alt="Drawing">
+        <div class="card-content">
+          <h3>Drawing</h3>
+          <p>Beautful arts made by people like Leonardo de vinci.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="B6.jpg" alt="Decorations">
+        <div class="card-content">
+          <h3>Other decorations</h3>
+          <p>Beautful decorations.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="B4.jpg" alt="Decorations">
+        <div class="card-content">
+          <h3>Decorations</h3>
+          <p>Beautful Decorations made by people.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="E1.php.jpg" alt="woven baskets">
+        <div class="card-content">
+          <h3> Other Drawings</h3>
+          <p>Beautful arts made by people.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 HandCraft & Art. All rights reserved.</p>
+    <p>Follow us on <a href="#">Instagram</a> | <a href="#">Facebook</a></p>
+  </footer>
+
+</body>
+</html>

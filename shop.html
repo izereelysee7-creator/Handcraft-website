@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shop | Galley - Handcraft & Arts</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fffdf9;
+      color: #333;
+    }
+
+    /* Navigation */
+    header {
+      background-color: #4d2c19;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.8em;
+      font-weight: bold;
+      color: #c47f4e;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #c47f4e;
+    }
+
+    /* Shop Section */
+    .shop {
+      padding: 60px 40px;
+      max-width: 1200px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .shop h1 {
+      font-size: 2.5em;
+      color: #c47f4e;
+      margin-bottom: 40px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .product-card {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 20px;
+    }
+
+    .product-info h3 {
+      margin-bottom: 10px;
+      color: #c47f4e;
+    }
+
+    .product-info p {
+      color: #555;
+      font-size: 0.95em;
+    }
+
+    .product-price {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #4d2c19;
+      color: #fff;
+      padding: 30px 40px;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    footer p {
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      color: #c47f4e;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .shop h1 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="logo">Hnadcraft & Arts</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="galley.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="contacts.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Shop Section -->
+  <section class="shop">
+    <h1>Our Handcrafted Products</h1>
+    <div class="products">
+      <div class="product-card">
+        <img src="P3.jpg" alt="Clay Vase" />
+        <div class="product-info">
+          <h3>Clay Vase</h3>
+          <p>Hand-sculpted terracotta vase with traditional patterns.</p>
+          <div class="product-price">$35.00</div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="P4.jpg" alt="Woven Basket" />
+        <div class="product-info">
+          <h3>Woven Basket</h3>
+          <p>Eco-friendly and colorful basket made from natural fibers.</p>
+          <div class="product-price">$50.00</div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="P5.jpg" alt="Beaded Necklace" />
+        <div class="product-info">
+          <h3>Beaded Necklace</h3>
+          <p>Beautifully handcrafted necklace using vibrant beads.</p>
+          <div class="product-price">$45.00</div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="P6.jpg" alt="Hand-painted Mug" />
+        <div class="product-info">
+          <h3>Painted Mug</h3>
+          <p>Ceramic mug with hand-painted floral design.</p>
+          <div class="product-price">$20.00</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="B7.jpg" alt="Decorations" />
+        <div class="product-info">
+          <h3>Decorations</h3>
+          <p>Handmade decorations.</p>
+          <div class="product-price">$40.00</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="B3.jpg" alt="Decorations" />
+        <div class="product-info">
+          <h3>Decorations</h3>
+          <p>Handmade decorations.</p>
+          <div class="product-price">$25.00</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="B5.jpg" alt="Decorations" />
+        <div class="product-info">
+          <h3>Decorations</h3>
+          <p>Handmade decorations.</p>
+          <div class="product-price">$15.00</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="E3.php.jpg" alt="Drawing" />
+        <div class="product-info">
+          <h3>Drawing</h3>
+          <p>drawings.</p>
+          <div class="product-price">$10.00</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Galley. All rights reserved.</p>
+    <p>Follow us on <a href="#">Instagram</a> | <a href="#">Facebook</a></p>
+  </footer>
+
+</body>
+</html>
